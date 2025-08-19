@@ -55,9 +55,20 @@ Key Findings
 8.	DAX (measures & KPIs)  
 •	Charts Used → KPI Cards, Donut Chart, Bar Chart, Line Chart, Matrix  
 
+ 📷 Dashboard Preview
+![Dashboard](Dashboard.png)
+
+ 🛠 Tools Used
+- Power BI  
+- Excel (for initial cleaning)  
+
+ 🔗 Live Demo
+[Download Power BI File](Instamart_Dashboard.pbix)
+
  📂 Repository Files
 •	`Instamart_Dashboard.pbix` → Power BI file  
 •	`Dashboard.png` → Dashboard screenshot  
 •	`README.md` → Documentation  
 
 👤 Created by: Vijay Kumar L
+
